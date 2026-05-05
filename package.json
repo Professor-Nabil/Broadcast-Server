@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "test": "vitest",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "start:server": "tsx bin/cli.ts start",
+    "start:client1": "tsx bin/cli.ts connect --url ws://localhost:8080",
+    "start:client2": "tsx bin/cli.ts connect --url ws://localhost:8080"
   },
   "devDependencies": {
     "@types/ws": "^8.18.1",
