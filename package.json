@@ -1,0 +1,19 @@
+{
+  "name": "broadcast-server",
+  "version": "1.0.0",
+  "description": "WebSocket-based CLI broadcast server",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "ws": "^8.18.0"
+  }
+}
